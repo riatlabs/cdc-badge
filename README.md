@@ -63,7 +63,7 @@ classic flash + reset button sequence in order to get it out of a boot loop.
 ## Expansions
 The badge has 3 expansion ports:
 - Raspberry Pi [40 pin GPIO header](https://pinout.xyz) ready to take any [HAT or pHAT](https://pinout.xyz/boards)
-- [SAO](https://badge.team/docs/standards/sao/) ~~Shitty~~ Standardized Add-On
+- [SAO](https://hackaday.io/project/175182-simple-add-ons-sao) ~~Shitty~~ Standardized Add-On
   port to connect small PCBs with blinky LEDs, speakers, and other bling.
 - [Grove](https://wiki.seeedstudio.com/Grove_System) compatible connector to
   interface with any Grove sensor or network module. Has selectable output
