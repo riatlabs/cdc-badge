@@ -35,6 +35,16 @@ works, but clips can break if you are not careful.
 By [ceetee](https://github.com/its-me-ct).\
 Licensed under [CERN Open Hardware Licence Version 2 - Permissive](../LICENSE).
 
+## gregor
+Two-part case secured by clips with keyboard and optional cover for the Rasp Pi
+header. Covers SAO port.
+
+[![front view of gregor's case](gregor/front-thumb.jpg)](gregor/front.jpg)
+[![back view of gregor's case](gregor/back-thumb.jpg)](gregor/back.jpg)
+
+By Gregor R.\
+Licensed under [CERN Open Hardware Licence Version 2 - Permissive](../LICENSE).
+
 ## header-cap
 A simple protective cover that fits into the Rasp Pi header and keeps the pins
 from rubbing on your clothes when wearing the badge.
