@@ -35,6 +35,22 @@ works, but clips can break if you are not careful.
 By [ceetee](https://github.com/its-me-ct).\
 Licensed under [CERN Open Hardware Licence Version 2 - Permissive](../LICENSE).
 
+## gametec
+Two-part case that keeps all ports accessible. Includes an optional cover for the
+Rasp Pi header. Holds ok with just the plastic but M3 screws are suggested by the
+author. Only available for v1.0 of the CDC Badge.
+
+[![front view of gametec's case](gametec/front-thumb.jpg)](gametec/front.jpg)
+[![back view of gametec's case](gametec/back-thumb.jpg)](gametec/back.jpg)
+
+The M3 screws tap directly into the plastic. Make sure to not choose too long
+screws as not to burst through the front. Screw them in tightly or else you may
+risk the buttons falling out.
+
+Links: [https://www.printables.com/model/1550245-cdc-badge-nametag-case](https://www.printables.com/model/1550245-cdc-badge-nametag-case)\
+By [Gametec_live](https://gametec-live.com/).\
+Licensed under [GPL v3](https://www.gnu.org/licenses/gpl-3.0.en.html).
+
 ## gregor
 Two-part case secured by clips with keyboard and optional cover for the Rasp Pi
 header. Covers SAO port.
