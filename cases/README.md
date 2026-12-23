@@ -21,6 +21,21 @@ Original (for CDC Badge v1.0) by [ari](https://is-a.cat/@ar).\
 Adapted to v1.1 by [bobotronic](https://github.com/bobotronic).\
 Licensed under [CC BY 4.0](http://creativecommons.org/licenses/by/4.0/).
 
+## bobotec
+Fork of gametec's two-part case that is secured by plastic inserts and keeps
+all ports accessible. Includes an optional cover for the Rasp Pi header.
+
+[![front view of bobotec's case](bobotec/front-thumb.jpg)](bobotec/front.jpg)
+[![back view of bobotec's case](bobotec/back-thumb.jpg)](bobotec/back.jpg)
+
+Modifications from gamatec case:
+- front and back covers now hold together by plastic inserts instead of screws;
+- button heights compatible with CDC Badge v1.1;
+- sturdier front cover with the help of bars.
+
+By [bobotronic](https://github.com/bobotronic).\
+Licensed under [GPL v3](https://www.gnu.org/licenses/gpl-3.0.en.html).
+
 ## ct
 Back-only case secured by clips. Exposes USB-C and SAO ports. Covers battery,
 Rasp Pi header and Grove connector.
@@ -36,9 +51,8 @@ By [ceetee](https://github.com/its-me-ct).\
 Licensed under [CERN Open Hardware Licence Version 2 - Permissive](../LICENSE).
 
 ## gametec
-Two-part case that keeps all ports accessible. Includes an optional cover for the
-Rasp Pi header. Holds ok with just the plastic but M3 screws are suggested by the
-author. Only available for v1.0 of the CDC Badge.
+Two-part case secured by screws that keeps all ports accessible. Includes an
+optional cover for the Rasp Pi header. Only available for v1.0 of the CDC Badge.
 
 [![front view of gametec's case](gametec/front-thumb.jpg)](gametec/front.jpg)
 [![back view of gametec's case](gametec/back-thumb.jpg)](gametec/back.jpg)
